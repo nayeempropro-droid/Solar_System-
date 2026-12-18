@@ -19,7 +19,9 @@ An animated solar system built entirely with HTML and CSS. The sun, all eight pl
 ## How to Run
 
 Download the files and open `index.html` in any modern browser.
+## Live Demo
 
+https://nayeempropro-droid.github.io/Solar_System-/
 ## What I Learned
 
 This project helped me practice CSS positioning, animations and pseudo-elements, and how to build complex visuals from simple shapes.
