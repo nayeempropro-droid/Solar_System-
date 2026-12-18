@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+    <style>
+    .grid-container {
+  display: grid;
+  /* Explicit Grid: মাত্র ২টি কলাম নির্ধারণ করা হয়েছে */
+  grid-template-columns: 100px 150px;
+
+  /* Implicit Grid: ব্রাউজার নিজে থেকে যে সারিগুলো বানাবে, সেগুলোর উচ্চতা */
+  grid-auto-rows: 80px;
+  gap: 10px;
+}
+
+.grid-item {
+  background-color: burlywood;
+  border: 1px solid orangered;
+  padding: 0.5rem;
+}
+
+
+</style>
+</head>
+<body>
+<div class="grid-container">
+  <div class="grid-item">Item 1</div>
+  <div class="grid-item">Item 2</div>
+  <div class="grid-item">Item 3</div>
+  <div class="grid-item">Item 4</div>
+  <div class="grid-item">Item 5</div>
+  <div class="grid-item">Item 6</div>
+</div>
+
+</body>
+</html>

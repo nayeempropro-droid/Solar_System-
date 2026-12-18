@@ -1,0 +1,407 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.space {
+  position: relative;
+  width: 600px;
+  height: 600px;
+}
+body {
+  background-color: #02030a;
+}
+.orbit {
+  animation: spin 5s linear infinite;
+  animation-delay: 3s;
+}
+ .star-one {
+  position: absolute;
+  top: 580px;
+  left: 200px;
+  height: 2px;
+  width: 2px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+.star-two {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  height: 3px;
+  width: 3px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 0.5s infinite;
+}
+
+.star-three {
+  position: absolute;
+  top: 60px;
+  left: 540px;
+  height: 2px;
+  width: 2px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 1s infinite;
+}
+
+.star-four {
+  position: absolute;
+  top: 300px;
+  left: 10px;
+  height: 2px;
+  width: 2px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 1.5s infinite;
+}
+
+.star-5 {
+  position: absolute;
+  top: 570px;
+  left: 70px;
+  height: 3px;
+  width: 3px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 2s infinite;
+}
+
+.star-6 {
+  position: absolute;
+  top: 560px;
+  left: 520px;
+  height: 2px;
+  width: 2px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 0.8s infinite;
+}
+
+.star-7 {
+  position: absolute;
+  top: 10px;
+  left: 300px;
+  height: 2px;
+  width: 2px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 1.8s infinite;
+}
+
+.star-8 {
+  position: absolute;
+  top: 330px;
+  left: 585px;
+  height: 3px;
+  width: 3px;
+  background: #FFF;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out 2.4s infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+.sun {
+  position: absolute;
+  top: 273px;
+  left: 273px;
+  height: 54px;
+  width: 54px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    hsl(51 100% 84%),
+    hsl(42 100% 50%) 60%,
+    hsl(26 100% 50%)
+  );
+  box-shadow: 0 0 30px 8px hsl(38 100% 50% / 0.6);
+}
+.orbit-mercury {
+  position: absolute;
+  top: 240px;
+  left: 240px;
+  height: 120px;
+  width: 120px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 2s;
+}
+.mercury {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  height: 15px;
+  width: 15px;
+  transform: translate(-50%, -50%);
+  background: #e5e5e5;
+}
+.mercury::after {
+  content: "mercury";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.orbit-venus {
+  position: absolute;
+  top: 215px;
+  left: 215px;
+  height: 170px;
+  width: 170px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 5s;
+}
+.venus {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  height: 20px;
+  width: 20px;
+  transform: translate(-50%, -50%);
+  background: #928590;
+}
+.venus::after {
+  content: "venus";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.orbit-earth {
+  position: absolute;
+  top: 187.5px;
+  left: 187.5px;
+  height: 225px;
+  width: 225px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 8s;
+}
+.earth {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  height: 20px;
+  width: 20px;
+  transform: translate(-50%, -50%);
+  background: rgb(0, 255, 255);
+}
+.earth::after {
+  content: "earth";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.orbit-mars {
+  position: absolute;
+  top: 160px;
+  left: 160px;
+  height: 280px;
+  width: 280px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 15s;
+}
+
+.mars {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  height: 14px;
+  width: 14px;
+  transform: translate(-50%, -50%);
+  background: #e2512d;
+}
+
+.mars::after {
+  content: "mars";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.orbit-jupiter {
+  position: absolute;
+  top: 125px;
+  left: 125px;
+  height: 350px;
+  width: 350px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 30s;
+}
+
+.jupiter {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  transform: translate(-50%, -50%);
+  background: #d9a066;
+}
+
+.jupiter::after {
+  content: "jupiter";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.saturn {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #e9d08a;
+}
+.saturn::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 230%;
+  height: 70%;
+  border: 3px solid #e6d3a0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-20deg);
+}
+.saturn::after {
+  content: "saturn";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 14px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+.orbit-saturn {
+  position: absolute;
+  top: 105px;
+  left: 105px;
+  height: 390px;
+  width: 390px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 45s;
+}
+.orbit-uranus {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 450px;
+  height: 450px;
+  box-sizing: border-box;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 65s;
+}
+
+.uranus {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #7fe3e8;
+}
+
+.uranus::after {
+  content: "uranus";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.orbit-neptune {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 510px;
+  height: 510px;
+  box-sizing: border-box;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  animation-duration: 85s;
+}
+
+.neptune {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: #3d5cff;
+}
+
+.neptune::after {
+  content: "neptune";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  font-size: 10px;
+  color: #fff;
+  white-space: nowrap;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
