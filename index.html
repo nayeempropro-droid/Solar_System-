@@ -1,38 +1,56 @@
 <!DOCTYPE html>
-
 <html>
+
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <title>Hello, World!</title>
-    <style>
-    .grid-container {
-  display: grid;
-  /* Explicit Grid: মাত্র ২টি কলাম নির্ধারণ করা হয়েছে */
-  grid-template-columns: 100px 150px;
-
-  /* Implicit Grid: ব্রাউজার নিজে থেকে যে সারিগুলো বানাবে, সেগুলোর উচ্চতা */
-  grid-auto-rows: 80px;
-  gap: 10px;
-}
-
-.grid-item {
-  background-color: burlywood;
-  border: 1px solid orangered;
-  padding: 0.5rem;
-}
-
-
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="solar-system.css">
+  <title>Solar System</title>
 </head>
-<body>
-<div class="grid-container">
-  <div class="grid-item">Item 1</div>
-  <div class="grid-item">Item 2</div>
-  <div class="grid-item">Item 3</div>
-  <div class="grid-item">Item 4</div>
-  <div class="grid-item">Item 5</div>
-  <div class="grid-item">Item 6</div>
-</div>
 
+<body>
+  <div class="space">
+    <h3>
+    OUR SOLAR SYSTEM 
+    </h3>
+    <div class="sun"></div>
+    <div class="orbit-mercury orbit">
+      <div class="planet mercury"></div>
+    </div>
+    <div class="orbit-venus orbit">
+      <div class="planet venus"></div>
+    </div>
+     <div class="orbit-earth orbit">
+      <div class="planet earth">
+        <div class="satellite-moon">
+          <div class="moon"></div>
+        </div>
+      </div>
+    </div>
+    <div class="orbit-mars orbit">
+      <div class="planet mars"></div>
+    </div>
+     <div class="orbit-jupiter orbit">
+      <div class="planet jupiter"></div>
+    </div>
+    <div class="orbit-saturn orbit">
+  <div class="planet saturn"></div>
+</div>
+<div class="orbit-uranus orbit">
+  <div class="planet uranus"></div>
+</div>
+<div class="orbit-neptune orbit">
+  <div class="planet neptune"></div>
+</div>
+<div class="star-one"></div>
+<div class="star-two"></div>
+<div class="star-three"></div>
+<div class="star-four"></div>
+<div class="star-5"></div>
+<div class="star-6"></div>
+<div class="star-7"></div>
+<div class="star-8"></div>
+  </div>
 </body>
+
 </html>
